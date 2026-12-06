@@ -94,7 +94,7 @@ return {
             { "<leader>z", "<cmd>NoNeckPain<CR>", desc = "Toggle centering", silent = true },
         },
         opts = {
-            width = 120,
+            width = 140,
             autocmds = {
                 enableOnVimEnter = "safe",
             },
