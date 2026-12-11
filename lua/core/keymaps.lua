@@ -55,6 +55,12 @@ vim.keymap.set("n", "<C-j>", "<C-w>j", { noremap = true })
 vim.keymap.set("n", "<C-k>", "<C-w>k", { noremap = true })
 vim.keymap.set("n", "<C-l>", "<C-w>l", { noremap = true })
 
+vim.keymap.set("n", "<C-d>", "zq*gv", { desc = "Select all matches of the word under cursor" })
+vim.keymap.set({ "n", "x" }, "<leader>mc", function()
+    local namespace = vim.api.nvim_create_namespace("nvim.multicursor")
+    vim.api.nvim_buf_clear_namespace(0, namespace, 0, -1)
+end, { desc = "Clear multicursors" })
+
 -- Fast movement
 vim.keymap.set("n", "<leader>ls", "^", { noremap = true, silent = true })
 vim.keymap.set("n", "<leader>le", "$", { noremap = true, silent = true })
