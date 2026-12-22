@@ -214,9 +214,6 @@ local specs = {
     -- LSP progress UI
     { "j-hui/fidget.nvim", event = "LspAttach", opts = {} },
 
-    -- LSP garbage collector
-    { "zeioth/garbage-day.nvim", event = "VeryLazy", opts = {} },
-
     -- Rust
     {
         "mrcjkb/rustaceanvim",
