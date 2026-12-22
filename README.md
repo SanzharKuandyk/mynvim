@@ -4,10 +4,12 @@ Personal Neovim configuration targeting Neovim 0.12.4+ (Windows oriented).
 (Btw, lsp is disabled by default)
 
 ## Windows prerequisites
+You can install prerequisites through their own installers or via package
+managers they list. You can install via chocolatey (on crates.io or npm
+package), but generally better to use native installer (if exists) or at least
+check out package managers where you can download safely in repo of the tool or website.
 
-Install [Chocolatey](https://chocolatey.org/install), open PowerShell as Administrator, and install the core tools:
-Or Install them one by one through they own installers (choco not always safe option, all up to you)
-
+Here installation via [Chocolatey](https://chocolatey.org/install), open PowerShell as Administrator (`choco` not always safe option, all up to you):
 ```powershell
 choco install git ripgrep fd cmake make mingw rustup.install 7zip -y
 ```
